@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "text": "In 1348, I pulled out a three-dollar flashlight in the village square...",
+    "say": "In thirteen forty eight, I pulled out a three dollar flashlight in the village square."
+  },
+  {
+    "id": 2,
+    "text": "...clicked one tiny red button and blinded the entire crowd...",
+    "say": "Clicked one tiny red button and blinded the entire crowd."
+  },
+  {
+    "id": 3,
+    "text": "...and ten minutes later, the King bowed and called me a sun god.",
+    "say": "And ten minutes later, the King bowed and called me a sun god."
+  },
+  {
+    "id": 4,
+    "text": "Everything was perfect—until the battery hit one percent.",
+    "say": "Everything was perfect. Until the battery hit one percent."
+  }
+]

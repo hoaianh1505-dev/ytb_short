@@ -1,0 +1,4 @@
+file 'd:/YTB_SHORT/projects/demo_v84_medieval_10s/clips/s01.mp4'
+file 'd:/YTB_SHORT/projects/demo_v84_medieval_10s/clips/s02.mp4'
+file 'd:/YTB_SHORT/projects/demo_v84_medieval_10s/clips/s03.mp4'
+file 'd:/YTB_SHORT/projects/demo_v84_medieval_10s/clips/s04.mp4'

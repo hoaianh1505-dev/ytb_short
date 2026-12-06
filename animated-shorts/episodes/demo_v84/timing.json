@@ -1,0 +1,259 @@
+{
+  "voice": "am_michael",
+  "speed": 1.14,
+  "total": 11.732,
+  "shots": [
+    {
+      "id": 1,
+      "voice": "am_michael",
+      "start": 0.0,
+      "end": 3.596,
+      "words": [
+        {
+          "w": "In",
+          "start": 0.0,
+          "end": 0.132
+        },
+        {
+          "w": "1348,",
+          "start": 0.132,
+          "end": 0.461
+        },
+        {
+          "w": "I",
+          "start": 0.461,
+          "end": 0.707
+        },
+        {
+          "w": "pulled",
+          "start": 0.707,
+          "end": 1.249
+        },
+        {
+          "w": "out",
+          "start": 1.249,
+          "end": 1.372
+        },
+        {
+          "w": "a",
+          "start": 1.372,
+          "end": 1.561
+        },
+        {
+          "w": "three-dollar",
+          "start": 1.561,
+          "end": 1.7
+        },
+        {
+          "w": "flashlight",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "w": "in",
+          "start": 1.84,
+          "end": 2.111
+        },
+        {
+          "w": "the",
+          "start": 2.111,
+          "end": 2.415
+        },
+        {
+          "w": "village",
+          "start": 2.415,
+          "end": 3.268
+        },
+        {
+          "w": "square",
+          "start": 3.268,
+          "end": 3.596
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "voice": "am_michael",
+      "start": 3.637,
+      "end": 6.371,
+      "words": [
+        {
+          "w": "clicked",
+          "start": 3.637,
+          "end": 3.86
+        },
+        {
+          "w": "one",
+          "start": 3.86,
+          "end": 4.081
+        },
+        {
+          "w": "tiny",
+          "start": 4.081,
+          "end": 4.426
+        },
+        {
+          "w": "red",
+          "start": 4.426,
+          "end": 4.599
+        },
+        {
+          "w": "button",
+          "start": 4.599,
+          "end": 5.108
+        },
+        {
+          "w": "and",
+          "start": 5.108,
+          "end": 5.264
+        },
+        {
+          "w": "blinded",
+          "start": 5.264,
+          "end": 5.617
+        },
+        {
+          "w": "the",
+          "start": 5.617,
+          "end": 5.674
+        },
+        {
+          "w": "entire",
+          "start": 5.674,
+          "end": 6.101
+        },
+        {
+          "w": "crowd",
+          "start": 6.101,
+          "end": 6.371
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "voice": "am_michael",
+      "start": 6.412,
+      "end": 9.064,
+      "words": [
+        {
+          "w": "and",
+          "start": 6.412,
+          "end": 6.512
+        },
+        {
+          "w": "ten",
+          "start": 6.512,
+          "end": 6.709
+        },
+        {
+          "w": "minutes",
+          "start": 6.709,
+          "end": 6.947
+        },
+        {
+          "w": "later,",
+          "start": 6.947,
+          "end": 7.415
+        },
+        {
+          "w": "the",
+          "start": 7.415,
+          "end": 7.53
+        },
+        {
+          "w": "King",
+          "start": 7.53,
+          "end": 7.759
+        },
+        {
+          "w": "bowed",
+          "start": 7.759,
+          "end": 8.039
+        },
+        {
+          "w": "and",
+          "start": 8.039,
+          "end": 8.162
+        },
+        {
+          "w": "called",
+          "start": 8.162,
+          "end": 8.383
+        },
+        {
+          "w": "me",
+          "start": 8.383,
+          "end": 8.482
+        },
+        {
+          "w": "a",
+          "start": 8.482,
+          "end": 8.548
+        },
+        {
+          "w": "sun",
+          "start": 8.548,
+          "end": 8.819
+        },
+        {
+          "w": "god.",
+          "start": 8.819,
+          "end": 9.064
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "voice": "am_michael",
+      "start": 9.105,
+      "end": 11.716,
+      "words": [
+        {
+          "w": "Everything",
+          "start": 9.105,
+          "end": 9.533
+        },
+        {
+          "w": "was",
+          "start": 9.533,
+          "end": 9.664
+        },
+        {
+          "w": "perfect",
+          "start": 9.664,
+          "end": 10.029
+        },
+        {
+          "w": "until",
+          "start": 10.029,
+          "end": 10.395
+        },
+        {
+          "w": "the",
+          "start": 10.395,
+          "end": 10.576
+        },
+        {
+          "w": "battery",
+          "start": 10.576,
+          "end": 10.674
+        },
+        {
+          "w": "hit",
+          "start": 10.674,
+          "end": 11.035
+        },
+        {
+          "w": "one",
+          "start": 11.035,
+          "end": 11.216
+        },
+        {
+          "w": "percent.",
+          "start": 11.216,
+          "end": 11.716
+        }
+      ]
+    }
+  ]
+}

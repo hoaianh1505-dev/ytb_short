@@ -1,0 +1,54 @@
+# Secrets & OS junk
+.env
+*.key
+*.pem
+credentials*.json
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+
+# Heavy local CC0 3D library (6.3+ GB) — auto-download via harvest_mega_library.py & expand_shared_vault_v84.py!
+assets/blender/library/
+assets/blender/cache/
+assets/blender/characters/_tmp_motion/
+assets/blender/characters/demo_15s/
+assets/blender/characters/*.mp4
+assets/blender/characters/*.blend1
+assets/memes/
+assets/reference_study/
+assets/reference_skills/**/*.zip
+assets/reference_skills/henrysstudiox/
+assets/reference_skills/thewealthyai/
+assets/reference_skills/github_repos/
+
+# Heavy reference captures & raw research
+research/
+ready_to_upload/
+assets/reference_skills/caesar_ricksclips_kit/**/frames/
+assets/reference_skills/caesar_ricksclips_kit/**/*.mp4
+assets/reference_skills/caesar_ricksclips_kit/**/*.mov
+assets/reference_skills/caesar_ricksclips_kit/**/*.mkv
+assets/reference_skills/caesar_ricksclips_kit/**/*.jpg
+assets/reference_skills/caesar_ricksclips_kit/**/*.png
+
+# Heavy Blender episode outputs & intermediate renders (keep ONLY demo_v84_medieval_10s template!)
+projects/*
+!projects/demo_v84_medieval_10s/
+projects/demo_v84_medieval_10s/tmp_frames/
+projects/demo_v84_medieval_10s/clips/
+projects/demo_v84_medieval_10s/base_scene.blend
+projects/demo_v84_medieval_10s/base_scene.blend1
+projects/demo_v84_medieval_10s/raw_concat.mp4
+projects/demo_v84_medieval_10s/mixed_master.wav
+
+# Animated-shorts heavy build/public caches (keep scripts, package.json, and demo_v84 shots.json!)
+animated-shorts/public/
+animated-shorts/out/
+animated-shorts/.remotion/
+animated-shorts/episodes/*
+!animated-shorts/episodes/demo_v84/
